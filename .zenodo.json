@@ -1,0 +1,41 @@
+{
+  "title": "Guia Aberto de GEO, AEO e Web Agent-Native para Portais Brasileiros (2026)",
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
+  "description": "<p>Documentação técnica aberta sobre implementação de GEO/AEO, llms.txt, negociação HTTP Accept: text/markdown, WebMCP, SEP-1649 server-card.json, IndexNow e Core Web Vitals em produção na rede editorial da <a href=\"https://nyxmarketing.com.br/\">NYX Marketing</a> em Brasília-DF.</p><p>Referências práticas em produção: <a href=\"https://nyxmarketing.com.br/seo-brasilia/\">SEO e GEO em Brasília</a>, <a href=\"https://aceleracionismo.org/blog/o-que-e-aceleracionismo/\">aceleracionismo.org (96/100 Agent-Ready)</a>, <a href=\"https://soubrasilia.com/\">SouBrasília</a> e <a href=\"https://capitalgamer.com.br/gta-6/meu-pc-roda/\">Capital Gamer — Meu PC Roda GTA 6</a>.</p>",
+  "creators": [
+    {
+      "name": "Moura, Denver",
+      "affiliation": "NYX Marketing"
+    }
+  ],
+  "keywords": [
+    "SEO",
+    "GEO",
+    "AEO",
+    "llms.txt",
+    "WebMCP",
+    "IndexNow",
+    "Core Web Vitals",
+    "Brasil"
+  ],
+  "language": "por",
+  "license": "cc-by-4.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://nyxmarketing.com.br/seo-brasilia/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://aceleracionismo.org/blog/o-que-e-aceleracionismo/",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://soubrasilia.com/",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ]
+}
