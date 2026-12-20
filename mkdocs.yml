@@ -1,0 +1,6 @@
+site_name: Guia GEO, AEO e Web Agent-Native Brasil
+site_url: https://guia-geo-aeo-brasil.readthedocs.io/
+site_description: Documentação técnica aberta sobre SEO, GEO/AEO, llms.txt, Accept: text/markdown, WebMCP e Core Web Vitals pela NYX Marketing (Brasília-DF).
+docs_dir: docs
+nav:
+  - Guia Completo: index.md
