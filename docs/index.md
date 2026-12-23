@@ -1,6 +1,6 @@
 # Guia Prático de SEO Técnico & GEO/AEO no Brasil (2026)
 
-Checklist aberto de engenharia de busca tradicional (**Google / Bing**) e otimização para motores generativos (**ChatGPT Search, Gemini, Perplexity e Microsoft Copilot**), baseado em medições reais de produção em uma rede de 17 portais e sites comerciais brasileiros.
+Checklist aberto de engenharia de busca tradicional (**Google / Bing**) e otimização para motores generativos (**ChatGPT Search, Gemini, Perplexity e Microsoft Copilot**), baseado em medições reais de produção em uma rede de 18 portais e sites comerciais brasileiros.
 
 > Mantido pela equipe técnica de SEO & IA da **[NYX Marketing (Brasília-DF)](https://nyxmarketing.com.br/seo-brasilia/)**.
 
@@ -43,6 +43,10 @@ Checklist aberto de engenharia de busca tradicional (**Google / Bing**) e otimiz
 3. **Páginas de prova e metodologia transparente:**
    - [Cases de SEO, Tráfego Pago e GEO da NYX Marketing](https://nyxmarketing.com.br/cases/)
    - [Marketing com Inteligência Artificial em Brasília](https://nyxmarketing.com.br/marketing-com-inteligencia-artificial-brasilia/)
+4. **Guias locais estruturados e utilitários gratuitos no navegador:**
+   - [Gastronomia BSB](https://gastronomiabsb.com.br/) e sua [metodologia de avaliação independente](https://gastronomiabsb.com.br/criterios/) (fichas técnicas e guias por região administrativa no DF).
+   - [Central de Serviços do SouBrasília](https://soubrasilia.com/servicos/), [Mapa do Lago Corumbá IV](https://lagocorumba.com/mapa/), [Agenda do Qual a Boa em Brasília](https://qualaboaembrasilia.com.br/agenda/) e [Agenda do Brasília Indica](https://brasiliaindica.com/agenda/).
+   - [Criação de sites rápidos em Brasília](https://nyxmarketing.com.br/criacao-de-sites-brasilia/) e [catálogo de ferramentas gratuitas no navegador](https://nyxmarketing.com.br/ferramentas-gratis/).
 
 ---
 
